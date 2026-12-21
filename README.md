@@ -1,2 +1,9 @@
-# My-project-2967
-This is a claude generated repo for further learning 
+# My Project
+
+A simple starter repo. Replace this text with a description of your project.
+
+## Usage
+
+```
+python main.py
+```
